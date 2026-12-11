@@ -2,6 +2,19 @@
 
 > A curated list of awesome resources, tools, and projects related to Gemara - the GRC Engineering Model for Automated Risk Assessment
 
+## Which tool do I need?
+
+| If you want to... | Start with |
+|---|---|
+| Validate Gemara documents against the schemas | The `cue` CLI with the [Gemara schemas](https://github.com/gemaraproj/gemara) |
+| Use Gemara documents in Go | [go-gemara](https://github.com/gemaraproj/go-gemara) |
+| Use Gemara documents in Python | [gemara-python](https://github.com/gemaraproj/gemara-python) |
+| Create and validate artifacts with AI assistance | [gemara-mcp](https://github.com/gemaraproj/gemara-mcp) |
+| Use Gemara AI skills and MCP configurations | [gemara-ai](https://github.com/gemaraproj/gemara-ai) |
+| Build interfaces for Gemara data | [gemara-react](https://github.com/gemaraproj/gemara-react) |
+| Use a command-line interface for Gemara | [grcli](https://github.com/gemaraproj/grcli) |
+| Publish Gemara artifact bundles to OCI registries | [gemara-publish-action](https://github.com/gemaraproj/gemara-publish-action) |
+
 ## Contents
 
 - [Project Resources](#project-resources)
