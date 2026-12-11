@@ -2,6 +2,23 @@
 
 > A curated list of awesome resources, tools, and projects related to Gemara - the GRC Engineering Model for Automated Risk Assessment
 
+## Which tool do I need?
+
+| If you want to... | Start with |
+|---|---|
+| Validate Gemara documents against the official schemas | The `cue` CLI with the [Gemara schemas](https://gemara.openssf.org/schema/) |
+| Use Gemara documents in Go | [go-gemara](https://github.com/gemaraproj/go-gemara) |
+| Use Gemara documents in Python | [gemara-python](https://github.com/gemaraproj/gemara-python) |
+| Create and manage artifacts through an MCP server | [gemara-mcp](https://github.com/gemaraproj/gemara-mcp) |
+| Install Gemara's integrated AI authoring workflow | [gemara-ai](https://github.com/gemaraproj/gemara-ai) |
+| Render Gemara artifacts in React | [gemara-react](https://github.com/gemaraproj/gemara-react) |
+| Validate, package, publish, and verify registry bundles from the CLI | [grcli](https://github.com/gemaraproj/grcli) |
+| Publish Gemara artifact bundles through GitHub Actions | [gemara-publish-action](https://github.com/gemaraproj/gemara-publish-action) |
+| Automate end-to-end compliance workflows | [complyctl](https://github.com/complytime/complyctl) (ComplyTime) |
+| Run automated security and compliance evaluations | [Privateer](https://privateerproj.com/) |
+| Assess GitHub repositories against the OSPS Baseline | [OSPS Baseline GitHub Action](https://github.com/marketplace/actions/open-source-project-security-baseline-scanner) |
+
+
 ## Contents
 
 - [Project Resources](#project-resources)
